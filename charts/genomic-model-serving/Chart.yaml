@@ -1,0 +1,6 @@
+apiVersion: v2
+name: genomic-model-serving
+description: Serve a local MLflow model through FastAPI on Kubernetes.
+type: application
+version: 0.2.0
+appVersion: "0.2.0"

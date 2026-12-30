@@ -1,0 +1,18 @@
+replicaCount: 1
+
+image:
+  repository: genomic-model-serving
+  tag: "0.2.0"
+  # Load the local image into kind before deploying.
+  pullPolicy: Never
+
+service:
+  port: 80
+
+resources:
+  requests:
+    cpu: 250m
+    memory: 384Mi
+  limits:
+    cpu: "1"
+    memory: 1Gi

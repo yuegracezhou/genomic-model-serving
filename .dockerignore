@@ -1,0 +1,15 @@
+**
+!requirements.txt
+!app/
+app/*
+!app/*.py
+!artifacts/
+artifacts/*
+!artifacts/*/
+artifacts/*/*
+!artifacts/*/model/
+!artifacts/*/model/**
+artifacts/latest.txt
+**/reference.json
+**/__pycache__/
+**/*.pyc

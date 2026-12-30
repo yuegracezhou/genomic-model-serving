@@ -23,3 +23,13 @@ models/
 kubeconfig*
 *.pem
 *.key
+
+# Local build outputs and packaging
+*.tgz
+*.zip
+*.log
+build/
+dist/
+*.egg-info/
+.ruff_cache/
+.coverage

@@ -1,0 +1,16 @@
+--- a/app/main.py
++++ b/app/main.py
+@@ -38,12 +38,7 @@
+     app.state.model = None
+
+
+-app = FastAPI(title="Genomic Model Serving", version="0.2.0", lifespan=lifespan)
+-
+-
+-@app.get("/version")
+-def version():
+-    return {"app_version": app.version, "run_id": app.state.run_id}
++app = FastAPI(title="Genomic Model Serving", version="0.1.0", lifespan=lifespan)
+
+
+ @app.get("/health")
